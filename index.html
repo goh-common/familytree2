@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goh Family Tree</title><link rel="stylesheet" href="style.css"></head><body>
+<header>
+ <b>Family Tree</b>
+ <span id="jump"></span>
+ <button id="fit">Fit</button>
+ <label>Circle <input id="ring" type="range" min="30" max="200" value="80"></label>
+ <label><input id="lens" type="checkbox" checked> Circle + magnify</label>
+ <span class="sp"></span>
+ <span id="who"></span>
+ <button id="adminBtn" hidden>Admin <i id="badge"></i></button>
+ <button id="authBtn">Log in</button>
+</header>
+<canvas id="c"></canvas>
+<div id="tip" hidden></div>
+<aside id="panel" hidden></aside>
+<div id="hint">Scroll to zoom at the pointer · drag to pan · click a person · <code>[</code> <code>]</code> resize circle</div>
+<dialog id="dlg"></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script></body></html>
